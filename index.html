@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="day">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day / Night Toggle</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- DAY BACKGROUND -->
+    <div class="bg day-bg">
+        <div class="sun"></div>
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+    </div>
+
+    <!-- NIGHT BACKGROUND -->
+    <div class="bg night-bg">
+        <div class="moon"></div>
+        <div class="aurora"></div>
+        <div class="stars" id="stars"></div>
+    </div>
+
+    <!-- TOGGLE -->
+    <div class="scene">
+        <p class="label" id="label">☀️ Dia</p>
+        <label class="switch">
+            <input type="checkbox" id="theme-toggle">
+            <span class="track">
+                <span class="thumb">
+                    <span class="thumb-icon" id="thumb-icon">☀️</span>
+                </span>
+            </span>
+        </label>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
